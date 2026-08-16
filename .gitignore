@@ -1,0 +1,23 @@
+# Binaries
+opencode-memory
+opencode-memory.exe
+*.exe
+
+# SQLite databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Backup / export files
+*.ndjson
+
+# Build output
+/dist/
+/bin/
+
+# OS files
+.DS_Store
+Thumbs.db
